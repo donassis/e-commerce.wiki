@@ -1,4 +1,4 @@
-# E-Commerce Platform: 3-Sprint Breakdown  
+# E-Commerce Platform: 4-Sprint Breakdown  
 
 ---
 ## **[Sprint 1](https://github.com/donassis/e-commerce/milestone/1): Software Requirement Specification** 
