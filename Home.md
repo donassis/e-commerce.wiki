@@ -26,6 +26,6 @@ To set up the project locally:
 
 ```sh
 git clone https://github.com/donassis/e-commerce.git
-cd your-project
+cd e-commerce
 npm install  
 npm start    
