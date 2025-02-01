@@ -1,7 +1,7 @@
 # 🛒 E-Commerce Project Wiki
 
 ## 📌 Project Overview
-Welcome to the **[Project Name]** GitHub Wiki! This e-commerce platform facilitates online transactions between buyers and sellers, with an administrator overseeing the system.
+Welcome to the **[Best Find]** GitHub Wiki! This e-commerce platform facilitates online transactions between buyers and sellers, with an administrator overseeing the system.
 
 - **Users:** Buyers, Sellers, Admins  
 - **Key Features:** User authentication, product listing, payment processing, order management, and admin controls  
