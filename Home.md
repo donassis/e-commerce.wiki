@@ -5,7 +5,13 @@ Welcome to the **[Best Find]** GitHub Wiki! This e-commerce platform facilitates
 
 - **Users:** Buyers, Sellers, Admins  
 - **Key Features:** User authentication, product listing, payment processing, order management, and admin controls  
-- **Tech Stack:** [List the programming languages, frameworks, and tools]  
+- **Tech Stack:** 
+  - Frontend: React.js, Tailwind CSS.
+  - Backend: Node.js, Express.js
+  - Database: PostgreSQL
+  - Authentication: JWT, OAuth
+  - Payments: Stripe, and PayPal integration.
+  - Deployment: Docker, AWS/GCP for deployment and scaling  
 - **Development Approach:** Agile methodology, broken into multiple sprints  
 
 ---
