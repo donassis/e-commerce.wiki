@@ -7,7 +7,7 @@
 ### **User Stories & Deliverables**  
 | **User Stories**         | **Key Deliverables**                                                                |  
 |--------------------------|-------------------------------------------------------------------------------------|  
-| **US-001**: SRS          | Complete the Software Requirements Specifications.                                  |  
+| **[US-001](https://github.com/donassis/e-commerce/issues/1)**: SRS          | Complete the Software Requirements Specifications.                                  |  
 | **US-002**: ReadMe       | Write detailed readMe for the platform.                                             |  
 
 ### **Acceptance Criteria**  
