@@ -1,7 +1,7 @@
 # E-Commerce Platform: 3-Sprint Breakdown  
 
 ---
-## **Sprint 1: Software Requirement Specification **  
+## **[Sprint 1](https://github.com/donassis/e-commerce/milestone/1): Software Requirement Specification **  
 **Goal**: Specify requirements for the **Best Find** e-commerce platform.  
 
 ### **User Stories & Deliverables**  
@@ -35,7 +35,7 @@
 
 ---
 
-## **Sprint 3: Transactions & Order Management**  
+## **[Sprint 3](https://github.com/donassis/e-commerce/milestone/3): Transactions & Order Management**  
 **Goal**: Enable purchasing, payments, and order tracking.  
 
 ### **User Stories & Deliverables**  
@@ -54,7 +54,7 @@
 
 ---
 
-## **Sprint 3: Post-Purchase & Optimization**  
+## **[Sprint 4](https://github.com/donassis/e-commerce/milestone/4): Post-Purchase & Optimization**  
 **Goal**: Handle returns, refine security/performance, and polish the platform.  
 
 ### **User Stories & Deliverables**  
@@ -72,9 +72,9 @@
 ---
 
 ## **Rationale**  
-1. **Sprint 1** focuses on **user onboarding** (US-001, US-002) and **product discovery** (US-003, US-004), which are prerequisites for transactions.  
-2. **Sprint 2** addresses the **purchasing lifecycle** (cart → payment → tracking) and **admin controls** (US-009).  
-3. **Sprint 3** handles **post-purchase workflows** (returns/refunds) and **optimizations** (US-010) to ensure scalability.  
+1. **Sprint 2** focuses on **user onboarding** (US-001, US-002) and **product discovery** (US-003, US-004), which are prerequisites for transactions.  
+2. **Sprint 3** addresses the **purchasing lifecycle** (cart → payment → tracking) and **admin controls** (US-009).  
+3. **Sprint 4** handles **post-purchase workflows** (returns/refunds) and **optimizations** (US-010) to ensure scalability.  
 
 ---
 
