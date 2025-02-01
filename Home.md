@@ -20,10 +20,10 @@ Welcome to the **[Best Find]** GitHub Wiki! This e-commerce platform facilitates
 Here’s what you’ll find in this wiki:
 
 - [User Stories](https://github.com/donassis/e-commerce/wiki/User-Stories) – High-level user stories for key features  
-- [System Architecture](https://github.com/your-repo/wiki/System-Architecture) – Overview of backend, frontend, and database design  
-- [API Documentation](https://github.com/your-repo/wiki/API-Documentation) – Endpoints, request/response formats  
-- [Sprint Planning](https://github.com/your-repo/wiki/Sprint-Planning) – Task breakdown for each sprint  
-- [Meeting Notes](https://github.com/your-repo/wiki/Meeting-Notes) – Scrum meeting summaries and key decisions  
+- [System Architecture](https://github.com/donassis/e-commerce/wiki/System-Architecture) – Overview of backend, frontend, and database design  
+- [API Documentation](https://github.com/donassis/e-commerce/wiki/API-Documentation) – Endpoints, request/response formats  
+- [Sprint Planning](https://github.com/donassis/e-commerce/wiki/Sprint-Planning) – Task breakdown for each sprint  
+- [Meeting Notes](https://github.com/donassis/e-commerce/wiki/Meeting-Notes) – Scrum meeting summaries and key decisions  
 
 ---
 
