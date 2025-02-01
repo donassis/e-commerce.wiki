@@ -13,7 +13,7 @@ Welcome to the **[Project Name]** GitHub Wiki! This e-commerce platform facilita
 ## 📂 Wiki Structure
 Here’s what you’ll find in this wiki:
 
-- [User Stories](https://github.com/your-repo/wiki/User-Stories) – High-level user stories for key features  
+- [User Stories](https://github.com/donassis/e-commerce/wiki/User-Stories) – High-level user stories for key features  
 - [System Architecture](https://github.com/your-repo/wiki/System-Architecture) – Overview of backend, frontend, and database design  
 - [API Documentation](https://github.com/your-repo/wiki/API-Documentation) – Endpoints, request/response formats  
 - [Sprint Planning](https://github.com/your-repo/wiki/Sprint-Planning) – Task breakdown for each sprint  
