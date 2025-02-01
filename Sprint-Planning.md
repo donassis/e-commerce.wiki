@@ -79,5 +79,5 @@
 ---
 
 **Notes**:  
-- Adjust sprint scope based on team capacity and stakeholder priorities.  
-- Include testing and documentation tasks in each sprint.  
+- Sprints scope will be adjusted based TA feedback.  
+- Testing and documentation tasks will be added in each sprint.  
