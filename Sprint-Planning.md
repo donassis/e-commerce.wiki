@@ -15,7 +15,7 @@
 - Clearly written readme with project objectives well articulated.  
 
 ---
-## **Sprint 2: Core Platform Setup & User Experience**  
+## **[Sprint 2](https://github.com/donassis/e-commerce/milestone/2): Core Platform Setup & User Experience**  
 **Goal**: Build foundational features for user accounts, product listings, and basic browsing.  
 
 ### **User Stories & Deliverables**  
