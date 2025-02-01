@@ -1,7 +1,7 @@
 # E-Commerce Platform: 3-Sprint Breakdown  
 
 ---
-## **[Sprint 1](https://github.com/donassis/e-commerce/milestone/1): Software Requirement Specification **  
+## **[Sprint 1](https://github.com/donassis/e-commerce/milestone/1): Software Requirement Specification** 
 **Goal**: Specify requirements for the **Best Find** e-commerce platform.  
 
 ### **User Stories & Deliverables**  
