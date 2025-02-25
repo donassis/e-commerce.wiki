@@ -16,16 +16,12 @@
 
 ---
 ## **[Sprint 2](https://github.com/donassis/e-commerce/milestone/2): Core Platform Setup & User Experience**  
-**Goal**: Build foundational features for user accounts, product listings, and basic browsing.  
+**Goal**: Create project diagrams.  
 
 ### **User Stories & Deliverables**  
 | **User Stories**         | **Key Deliverables**                                                                 |  
 |--------------------------|-------------------------------------------------------------------------------------|  
-| **US-001**: User Auth     | Secure registration/login system with hashed passwords and error handling.          |  
-| **US-002**: Role Control  | Role-based access (buyer/seller/admin) and restricted page permissions.             |  
-| **US-003**: Product List  | Seller dashboard for adding/editing products (title, price, images, etc.).          |  
-| **US-004**: Product Search| Search by keyword, filter by category/price, and detailed product pages.            |  
-| **US-010**: Performance   | Basic security measures (encryption, SQL/XSS prevention).                           |  
+| **US-001**: Diagrams     | State, class, activity, sequence, architecture and user diagrams.          |  
 
 ### **Acceptance Criteria**  
 - Users can register, log in, and log out.  
@@ -41,6 +37,11 @@
 ### **User Stories & Deliverables**  
 | **User Stories**          | **Key Deliverables**                                                                 |  
 |---------------------------|-------------------------------------------------------------------------------------|  
+| **US-001**: User Auth     | Secure registration/login system with hashed passwords and error handling.          |  
+| **US-002**: Role Control  | Role-based access (buyer/seller/admin) and restricted page permissions.             |  
+| **US-003**: Product List  | Seller dashboard for adding/editing products (title, price, images, etc.).          |  
+| **US-004**: Product Search| Search by keyword, filter by category/price, and detailed product pages.            |  
+| **US-010**: Performance   | Basic security measures (encryption, SQL/XSS prevention).                           |  
 | **US-005**: Shopping Cart  | Persistent cart with dynamic pricing and checkout flow.                             |  
 | **US-006**: Payments       | Stripe/PayPal integration with encrypted payment data and receipts.                 |  
 | **US-007**: Order Tracking | Order history page with status updates (Pending → Shipped → Delivered).             |  
