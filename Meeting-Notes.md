@@ -1,5 +1,3 @@
-# E-Commerce Project Wiki
-
 ## Meeting Records
 This wiki documents the meetings held for discussing each sprint's objectives and planning.
 
