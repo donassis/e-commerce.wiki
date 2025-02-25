@@ -11,8 +11,8 @@
 | **US-002**: ReadMe       | Write detailed readMe for the platform.                                             |  
 
 ### **Acceptance Criteria**  
-- Clearly defined SPS.  
-- Clearly written readme with project objectives well articulated.  
+✅ Clearly defined SPS.  
+✅ Clearly written readme with project objectives well articulated.  
 
 ---
 ## **[Sprint 2](https://github.com/donassis/e-commerce/milestone/2): Core Platform Setup & User Experience**  
@@ -24,10 +24,9 @@
 | **US-001**: Diagrams     | State, class, activity, sequence, architecture and user diagrams.          |  
 
 ### **Acceptance Criteria**  
-- Users can register, log in, and log out.  
-- Sellers can create product listings visible to buyers.  
-- Buyers can search/filter products.  
-- Admins can assign roles.  
+- Clearly defined and structured diagrams for each system component.
+- Proper documentation of all diagrams in the project wiki.
+- Ensure diagrams align with the project’s software requirements.  
 
 ---
 
@@ -48,10 +47,10 @@
 | **US-009**: Admin Approval | Admin dashboard to approve/block products and users.                                |  
 
 ### **Acceptance Criteria**  
-- Buyers can add items to a cart and complete checkout.  
-- Payment gateway processes transactions securely.  
-- Buyers receive order confirmations and track status.  
-- Admins moderate products/users.  
+✅ Buyers can add items to a cart and complete checkout.  
+✅ Payment gateway processes transactions securely.  
+✅ Buyers receive order confirmations and track status.  
+✅ Admins moderate products/users.  
 
 ---
 
@@ -66,16 +65,15 @@
 | **Tech Debt & Polish**     | Bug fixes, UI/UX improvements, and documentation.                                   |  
 
 ### **Acceptance Criteria**  
-- Buyers can request returns within a timeframe, and admins process refunds.  
-- System handles 1,000 concurrent users with <2s API responses.  
-- Final security audits and performance tuning.  
+✅ Buyers can request returns within a timeframe, and admins process refunds.  
+✅ System handles 1,000 concurrent users with <2s API responses.  
+✅ Final security audits and performance tuning.  
 
 ---
 
-## **Rationale**  
-1. **Sprint 2** focuses on **user onboarding** (US-001, US-002) and **product discovery** (US-003, US-004), which are prerequisites for transactions.  
-2. **Sprint 3** addresses the **purchasing lifecycle** (cart → payment → tracking) and **admin controls** (US-009).  
-3. **Sprint 4** handles **post-purchase workflows** (returns/refunds) and **optimizations** (US-010) to ensure scalability.  
+## **Rationale**    
+1. **Sprint 3** focuses on **user onboarding** (US-001, US-002) and **product discovery** (US-003, US-004), which are prerequisites for transactions and addresses the **purchasing lifecycle** (cart → payment → tracking) and **admin controls** (US-009).  
+2. **Sprint 4** handles **post-purchase workflows** (returns/refunds) and **optimizations** (US-010) to ensure scalability.  
 
 ---
 
