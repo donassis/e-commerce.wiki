@@ -3,6 +3,17 @@
 # Class Diagrams
 ![Class Diagram](https://github.com/donassis/e-commerce/blob/main/uml/images/class/classes.png)
 # Component Diagrams
+![Admin Component ](https://github.com/donassis/e-commerce/blob/main/uml/images/component/admin-component-level.png)
+![Admin Management Component ](https://github.com/donassis/e-commerce/blob/main/uml/images/component/admin-mgt-component.png)
+![User Component ](https://github.com/donassis/e-commerce/blob/main/uml/images/component/user-component-level.png)
+![Management Component ](https://github.com/donassis/e-commerce/blob/main/uml/images/component/mgt-component.png)
+![Order Component](https://github.com/donassis/e-commerce/blob/main/uml/images/component/order-component-level.png)
+![Order Management ](https://github.com/donassis/e-commerce/blob/main/uml/images/component/order-mgt-component.png)
+![Payment System Component ](https://github.com/donassis/e-commerce/blob/main/uml/images/component/payment-sys-component.png)
+![Payment Component ](https://github.com/donassis/e-commerce/blob/main/uml/images/component/product-component-level.png)
+![Shipment Component ](https://github.com/donassis/e-commerce/blob/main/uml/images/component/shipment-component.png)
+![System Component ](https://github.com/donassis/e-commerce/blob/main/uml/images/component/sys-component.png)
+![View Component](https://github.com/donassis/e-commerce/blob/main/uml/images/component/view-component.png)
 # Activity Diagrams
 ![Admin Activity ](https://github.com/donassis/e-commerce/blob/main/uml/images/activity/admin-approval-activity.png)
 ![Order Processing ](https://github.com/donassis/e-commerce/blob/main/uml/images/activity/order-processing-activity.png)
