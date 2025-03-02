@@ -4,6 +4,25 @@
 ![Class Diagram](https://github.com/donassis/e-commerce/blob/main/uml/images/class/classes.png)
 # Component Diagrams
 # Activity Diagrams
+![Admin Activity ](https://github.com/donassis/e-commerce/blob/main/uml/images/activity/admin-approval-activity.png)
+![Order Processing ](https://github.com/donassis/e-commerce/blob/main/uml/images/activity/order-processing-activity.png)
+![Payment Processing ](https://github.com/donassis/e-commerce/blob/main/uml/images/activity/payment-processing-activity.png)
+![Returns Refund Activity ](https://github.com/donassis/e-commerce/blob/main/uml/images/activity/return-refund-activity.png)
+![Shipment Tracking](https://github.com/donassis/e-commerce/blob/main/uml/images/activity/shipment-tracking-activity.png)
+![Shopping Cart](https://github.com/donassis/e-commerce/blob/main/uml/images/activity/shopping-cart-activity.png)
+![User Registration ](https://github.com/donassis/e-commerce/blob/main/uml/images/activity/user-registration-activity.png)
 # Sequence Diagrams
+![Sequence Diagram](https://github.com/donassis/e-commerce/blob/main/uml/images/sequence/sequence-diagram.png)
 # State Diagrams
+![Admin State](https://github.com/donassis/e-commerce/blob/main/uml/images/state/admin-state.png)
+![Authentication State](https://github.com/donassis/e-commerce/blob/main/uml/images/state/auth-state.png)
+![Cart State](https://github.com/donassis/e-commerce/blob/main/uml/images/state/cart-state.png)
+![Order State](https://github.com/donassis/e-commerce/blob/main/uml/images/state/order-state.png)
+![Product Lifecycle](https://github.com/donassis/e-commerce/blob/main/uml/images/state/product-lifecycle-state.png)
+![Product State](https://github.com/donassis/e-commerce/blob/main/uml/images/state/product-states.png)
+![Refund State](https://github.com/donassis/e-commerce/blob/main/uml/images/state/refund-state.png)
+![Shipment State](https://github.com/donassis/e-commerce/blob/main/uml/images/state/shipment-state.png)
+![User Approval](https://github.com/donassis/e-commerce/blob/main/uml/images/state/user-approval-state.png)
+![User State](https://github.com/donassis/e-commerce/blob/main/uml/images/state/user-state.png)
 # Use Case Diagrams
+![Use Case](https://github.com/donassis/e-commerce/blob/main/uml/images/use-case/use-case.png)
