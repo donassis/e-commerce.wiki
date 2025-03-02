@@ -1,5 +1,6 @@
 # Architecture Diagrams
 # Class Diagrams
+![Class Diagram](https://github.com/donassis/e-commerce/blob/main/uml/images/class/classes.png)
 # Component Diagrams
 # Activity Diagrams
 # Sequence Diagrams
