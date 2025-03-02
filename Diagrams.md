@@ -1,6 +1,6 @@
-# Architecture Diagrams
+# Architecture Diagram
 ![Architecture Design](https://github.com/donassis/e-commerce/blob/main/uml/images/architecture/architecture-design.png)
-# Class Diagrams
+# Class Diagram
 ![Class Diagram](https://github.com/donassis/e-commerce/blob/main/uml/images/class/classes.png)
 # Component Diagrams
 ![Admin Component ](https://github.com/donassis/e-commerce/blob/main/uml/images/component/admin-component-level.png)
@@ -35,5 +35,5 @@
 ![Shipment State](https://github.com/donassis/e-commerce/blob/main/uml/images/state/shipment-state.png)
 ![User Approval](https://github.com/donassis/e-commerce/blob/main/uml/images/state/user-approval-state.png)
 ![User State](https://github.com/donassis/e-commerce/blob/main/uml/images/state/user-state.png)
-# Use Case Diagrams
+# Use Case Diagram
 ![Use Case](https://github.com/donassis/e-commerce/blob/main/uml/images/use-case/use-case.png)
