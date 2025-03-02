@@ -11,7 +11,7 @@ Welcome to the **Best Find** GitHub Wiki! This e-commerce platform facilitates o
   - Database: PostgreSQL
   - Authentication: JWT, OAuth
   - Payments: Stripe, and PayPal integration.
-  - Deployment: Docker, AWS/GCP for deployment and scaling  
+  - Deployment: Vercel for deployment and scaling  
 - **Development Approach:** Agile methodology, broken into multiple sprints  
 
 ---
